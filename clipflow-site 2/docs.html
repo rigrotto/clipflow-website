@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ClipFlow documentation." />
+  <title>ClipFlow Docs</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="docs-body">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="" class="brand-logo" />
+      <span>ClipFlow</span>
+      <em>Docs</em>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="#getting-started">Getting started</a>
+      <a href="#using">Using ClipFlow</a>
+      <a href="#help">Help</a>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="Toggle theme">
+      <span class="theme-icon">◐</span>
+    </button>
+  </header>
+
+  <div class="docs-layout">
+    <aside class="docs-sidebar">
+      <div>
+        <small>Getting started</small>
+        <a href="#introduction">Introduction</a>
+        <a href="#install">Installation</a>
+        <a href="#first-launch">First launch</a>
+      </div>
+
+      <div>
+        <small>Using ClipFlow</small>
+        <a href="#history">Clipboard history</a>
+        <a href="#search">Search and filters</a>
+        <a href="#pinning">Pinning</a>
+        <a href="#images">Images</a>
+        <a href="#shortcuts">Shortcuts</a>
+      </div>
+
+      <div>
+        <small>Settings</small>
+        <a href="#themes">Themes</a>
+        <a href="#monitoring">Monitoring</a>
+        <a href="#limits">History limits</a>
+      </div>
+
+      <div>
+        <small>Help</small>
+        <a href="#limitations">Known limitations</a>
+        <a href="#privacy">Privacy and storage</a>
+        <a href="#bugs">Report a bug</a>
+      </div>
+    </aside>
+
+    <main class="docs-content">
+      <section id="introduction">
+        <span class="eyebrow">Documentation</span>
+        <h1>Welcome to ClipFlow.</h1>
+        <p class="lead">
+          ClipFlow is a lightweight, local-first clipboard manager designed to
+          make copied text, links and image snippets easy to find and reuse.
+        </p>
+      </section>
+
+      <section id="install">
+        <h2>Installation</h2>
+        <ol>
+          <li>Download the latest DMG from the GitHub Releases page.</li>
+          <li>Open the DMG and drag ClipFlow into Applications.</li>
+          <li>Open ClipFlow from Applications.</li>
+        </ol>
+
+        <div class="callout">
+          <strong>Beta note</strong>
+          <p>
+            ClipFlow is currently unsigned and not notarized. macOS may display
+            a security warning when opening the app on another Mac.
+          </p>
+        </div>
+      </section>
+
+      <section id="first-launch">
+        <h2>First launch</h2>
+        <p>
+          ClipFlow begins monitoring copied text and links while the application
+          is running. New clips appear at the top of the history.
+        </p>
+      </section>
+
+      <section id="history">
+        <h2>Clipboard history</h2>
+        <p>
+          Text, links and supported images are added automatically. Text and link
+          history is stored locally in SQLite and restored when ClipFlow reopens.
+        </p>
+      </section>
+
+      <section id="search">
+        <h2>Search and filters</h2>
+        <p>
+          Use the search field to filter clips by their content. The sidebar can
+          also filter text, links, images and pinned clips.
+        </p>
+      </section>
+
+      <section id="pinning">
+        <h2>Pinning</h2>
+        <p>
+          Pin frequently used clips to keep them above regular history items.
+          Pin changes are saved locally.
+        </p>
+      </section>
+
+      <section id="images">
+        <h2>Images</h2>
+        <p>
+          Small copied images can appear as previews. Large images are currently
+          ignored to protect performance during the beta.
+        </p>
+      </section>
+
+      <section id="shortcuts">
+        <h2>Keyboard shortcuts</h2>
+        <table>
+          <thead>
+            <tr><th>Action</th><th>Shortcut</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Focus search</td><td><kbd>/</kbd></td></tr>
+            <tr><td>Copy selected clip</td><td><kbd>Enter</kbd></td></tr>
+            <tr><td>Pin or unpin</td><td><kbd>P</kbd></td></tr>
+            <tr><td>Delete selected clip</td><td><kbd>Delete</kbd> or <kbd>Backspace</kbd></td></tr>
+            <tr><td>Clear and unfocus search</td><td><kbd>Esc</kbd></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="themes">
+        <h2>Themes</h2>
+        <p>
+          Choose System, Light or Dark in Settings. System follows your macOS
+          appearance.
+        </p>
+      </section>
+
+      <section id="monitoring">
+        <h2>Clipboard monitoring</h2>
+        <p>
+          Pause or resume clipboard monitoring from Settings. The preference is
+          remembered between launches.
+        </p>
+      </section>
+
+      <section id="limits">
+        <h2>History limits</h2>
+        <p>
+          Choose how many clipboard items ClipFlow keeps. Lower limits reduce
+          storage usage.
+        </p>
+      </section>
+
+      <section id="limitations">
+        <h2>Known limitations</h2>
+        <ul>
+          <li>Apple Silicon Macs only in the current beta.</li>
+          <li>Image support is experimental.</li>
+          <li>Large images are ignored to protect performance.</li>
+          <li>Image history is not yet fully persistent.</li>
+          <li>Global shortcuts are not included yet.</li>
+        </ul>
+      </section>
+
+      <section id="privacy">
+        <h2>Privacy and storage</h2>
+        <p>
+          ClipFlow is local-first. Clipboard data is not uploaded by the app,
+          and no account is required.
+        </p>
+      </section>
+
+      <section id="bugs">
+        <h2>Report a bug</h2>
+        <p>
+          Open an issue in the ClipFlow GitHub repository with your macOS
+          version, ClipFlow version and steps to reproduce the problem.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

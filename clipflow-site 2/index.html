@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ClipFlow — a lightweight, local-first clipboard manager for macOS." />
+  <title>ClipFlow — Your clipboard, remembered.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ClipFlow home">
+      <img src="assets/logo.png" alt="" class="brand-logo" />
+      <span>ClipFlow</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#features">Features</a>
+      <a href="#demo">Demo</a>
+      <a href="#download">Download</a>
+      <a href="docs.html">Docs</a>
+      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="Toggle theme">
+      <span class="theme-icon">◐</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ClipFlow 0.1 Beta</span>
+        <h1>Your clipboard,<br><span>remembered.</span></h1>
+        <p>
+          A fast, lightweight and local-first clipboard manager for macOS.
+          Search, pin and reuse what you copy without accounts, ads or cloud lock-in.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#download">Download Beta</a>
+          <a class="button secondary" href="docs.html">Read the docs</a>
+        </div>
+
+        <div class="hero-meta">
+          <span>Apple Silicon</span>
+          <span>Local SQLite storage</span>
+          <span>Lightweight by design</span>
+        </div>
+      </div>
+
+      <div class="app-window" aria-label="ClipFlow app preview">
+        <div class="window-bar">
+          <div class="traffic-lights" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="window-title">ClipFlow</span>
+        </div>
+
+        <div class="window-content">
+          <aside class="preview-sidebar">
+            <img src="assets/logo.png" alt="" class="preview-logo" />
+            <small>Library</small>
+            <button class="active" data-filter="all"><i data-lucide="clipboard-list"></i>All Clips</button>
+            <button data-filter="text"><i data-lucide="file-text"></i>Text</button>
+            <button data-filter="link"><i data-lucide="link-2"></i>Links</button>
+            <button data-filter="image"><i data-lucide="image"></i>Images</button>
+            <button data-filter="colour"><i data-lucide="palette"></i>Colours</button>
+            <div class="spacer"></div>
+            <button><i data-lucide="settings"></i>Settings</button>
+          </aside>
+
+          <div class="preview-main">
+            <div class="preview-search">Search clipboard…</div>
+
+            <article class="clip-row selected">
+              <span class="clip-symbol"><i data-lucide="file-text"></i></span>
+              <div>
+                <strong>npm run tauri build</strong>
+                <small>Text · Just now</small>
+              </div>
+            </article>
+
+            <article class="clip-row">
+              <span class="clip-symbol"><i data-lucide="link-2"></i></span>
+              <div>
+                <strong>https://clipflow.app</strong>
+                <small>Link · 2 minutes ago</small>
+              </div>
+            </article>
+
+            <article class="clip-row">
+              <span class="clip-symbol"><i data-lucide="palette"></i></span>
+              <div>
+                <strong>#5EEAD4</strong>
+                <small>Colour · 5 minutes ago</small>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <p>No account.</p>
+      <p>No cloud dependency.</p>
+      <p>No unnecessary background services.</p>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">Features</span>
+        <h2>Everything you need.<br>Nothing you don’t.</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="icon-tile"><i data-lucide="clipboard-list"></i></div>
+          <h3>Clipboard history</h3>
+          <p>ClipFlow remembers copied text, links and supported images automatically.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-tile"><i data-lucide="search"></i></div>
+          <h3>Instant search</h3>
+          <p>Find previous clips immediately using fast, local search.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-tile"><i data-lucide="pin"></i></div>
+          <h3>Pin important clips</h3>
+          <p>Keep addresses, commands, templates and snippets close at hand.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-tile"><i data-lucide="image"></i></div>
+          <h3>Image previews</h3>
+          <p>Preview copied screenshots and image snippets directly in your history.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-tile"><i data-lucide="palette"></i></div>
+          <h3>Light and dark</h3>
+          <p>Use light, dark or system appearance to match your Mac.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-tile"><i data-lucide="database"></i></div>
+          <h3>Local first</h3>
+          <p>Your clipboard history stays on your computer in a local SQLite database.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="demo" class="section demo-section">
+      <div class="section-heading">
+        <span class="eyebrow">Interactive demo</span>
+        <h2>Try the ClipFlow experience.</h2>
+        <p class="section-copy">
+          Search, filter, pin and delete sample clips directly in the browser.
+          This demo does not read your real clipboard.
+        </p>
+      </div>
+
+      <div class="demo-shell" aria-label="Interactive ClipFlow demo">
+        <div class="demo-titlebar">
+          <div class="traffic-lights" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <strong>ClipFlow Demo</strong>
+          <button id="demo-reset" type="button" class="demo-reset">
+            <i data-lucide="rotate-ccw"></i>
+            Reset
+          </button>
+        </div>
+
+        <div class="demo-layout">
+          <aside class="demo-sidebar">
+            <img src="assets/logo.png" alt="" class="demo-logo" />
+            <small>Library</small>
+            <button type="button" class="active" data-demo-filter="all">
+              <i data-lucide="clipboard-list"></i><span>All Clips</span>
+            </button>
+            <button type="button" data-demo-filter="text">
+              <i data-lucide="file-text"></i><span>Text</span>
+            </button>
+            <button type="button" data-demo-filter="link">
+              <i data-lucide="link-2"></i><span>Links</span>
+            </button>
+            <button type="button" data-demo-filter="colour">
+              <i data-lucide="palette"></i><span>Colours</span>
+            </button>
+            <button type="button" data-demo-filter="pinned">
+              <i data-lucide="pin"></i><span>Pinned</span>
+            </button>
+          </aside>
+
+          <div class="demo-main">
+            <label class="demo-search-wrap">
+              <i data-lucide="search"></i>
+              <input id="demo-search" type="search" placeholder="Search clipboard…" />
+            </label>
+
+            <div id="demo-list" class="demo-list" aria-live="polite"></div>
+
+            <div id="demo-empty" class="demo-empty" hidden>
+              <i data-lucide="clipboard-x"></i>
+              <strong>No matching clips</strong>
+              <span>Try a different search or filter.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shortcuts-section">
+      <div class="section-heading">
+        <span class="eyebrow">Keyboard-first</span>
+        <h2>Move quickly without leaving the keyboard.</h2>
+      </div>
+
+      <div class="shortcut-list">
+        <div><span>Focus search</span><kbd>/</kbd></div>
+        <div><span>Copy selected clip</span><kbd>Enter</kbd></div>
+        <div><span>Pin or unpin</span><kbd>P</kbd></div>
+        <div><span>Delete selected clip</span><kbd>⌫</kbd></div>
+        <div><span>Clear search</span><kbd>Esc</kbd></div>
+      </div>
+    </section>
+
+    <section id="download" class="section download-card">
+      <div>
+        <span class="eyebrow">Download</span>
+        <h2>Try ClipFlow 0.1 Beta.</h2>
+        <p>
+          Available now for Apple Silicon Macs. Image support is experimental,
+          and the app is currently unsigned and not notarized.
+        </p>
+      </div>
+
+      <div class="download-actions">
+        <a class="button primary" href="https://github.com/" target="_blank" rel="noreferrer">
+          Download from GitHub
+        </a>
+        <a class="text-link" href="docs.html#install">Installation guide →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="index.html">
+      <img src="assets/logo.png" alt="" class="brand-logo" />
+      <span>ClipFlow</span>
+    </a>
+    <p>Lightweight clipboard history for macOS.</p>
+    <p>© 2026 ClipFlow</p>
+  </footer>
+</body>
+</html>
